@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+*.csv
+*.xlsx
+*.json
+!sample_data.csv
